@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Edit Profile – Adelaide Foundation</title>
+        <style>
+            body {
+                      font-family: Arial, sans-serif;
+                            background: #f8f8ff;
+                                  margin: 0;
+                                        padding: 0;
+            }
+
+                /* Header */
+                    header {
+                              background: #fff;
+                                    padding: 15px;
+                                          text-align: left;
+                                                border-bottom: 1px solid #ddd;
+                    }
+                        header h1 {
+                                  margin: 0;
+                                        font-size: 22px;
+                                              font-weight: bold;
+                                                    color: #222;
+                        }
+                            header span {
+                                      color: #d32f2f; /* red for “net” */
+                            }
+                                header small {
+                                          display: block;
+                                                font-size: 12px;
+                                                      color: #555;
+                                }
+
+                                    /* Container */
+                                        .container {
+                                                  width: 90%;
+                                                        max-width: 500px;
+                                                              margin: 25px auto;
+                                                                    background: #fff;
+                                                                          padding: 20px;
+                                                                                border-radius: 10px;
+                                                                                      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                                        }
+
+                                            /* Headings */
+                                                .title-black {
+                                                          font-size: 20px;
+                                                                font-weight: bold;
+                                                                      color: #000;
+                                                                            margin-bottom: 15px;
+                                                }
+                                                    .title-blue {
+                                                              font-size: 18px;
+                                                                    font-weight: bold;
+                                                                          color: #3f51b5; /* blue */
+                                                                                margin: 15px 0 10px 0;
+                                                    }
+
+                                                        /* Input fields */
+                                                            label {
+                                                                      font-size: 14px;
+                                                                            color: #333;
+                                                                                  display: block;
+                                                                                        margin: 8px 0 4px;
+                                                            }
+                                                                input {
+                                                                          width: 100%;
+                                                                                padding: 10px;
+                                                                                      border: none;
+                                                                                            border-radius: 8px;
+                                                                                                  background: #f1f1f9;
+                                                                                                        font-size: 14px;
+                                                                                                              color: #333;
+                                                                                                                    outline: none;
+                                                                }
+
+                                                                    /* Button */
+                                                                        .btn {
+                                                                                  width: 100%;
+                                                                                        padding: 12px;
+                                                                                              background: #3f51b5;
+                                                                                                    color: #fff;
+                                                                                                          border: none;
+                                                                                                                border-radius: 8px;
+                                                                                                                      font-size: 15px;
+                                                                                                                            font-weight: bold;
+                                                                                                                                  margin-top: 20px;
+                                                                                                                                        cursor: pointer;
+                                                                        }
+                                                                            .btn:hover {
+                                                                                      background: #2c3e9f;
+                                                                            }
+                                                                              </style>
+                                                                              </head>
+                                                                              <body>
+
+                                                                                <!-- Header -->
+                                                                                  <header>
+                                                                                      <h1>edu<span>net</span> <small>foundation</small></h1>
+                                                                                        </header>
+
+                                                                                          <!-- Profile Container -->
+                                                                                            <div class="container">
+                                                                                                <h2 class="title-black">Edit Profile</h2>
+
+                                                                                                    <!-- Gmail Section -->
+                                                                                                        <label>Enter Gmail ID (Gmail Id is preferred):</label>
+                                                                                                            <input type="email" value="srishty0806@gmail.com">
+
+                                                                                                                <label>Re-enter Gmail ID (Gmail Id is preferred):</label>
+                                                                                                                    <input type="email" value="srishty0806@gmail.com">
+
+                                                                                                                        <!-- Basic Details -->
+                                                                                                                            <h2 class="title-blue">Basic Details</h2>
+
+                                                                                                                                <label>Name *</label>
+                                                                                                                                    <input type="text" value="SRISHTY S">
+
+                                                                                                                                        <label>Email Address *</label>
+                                                                                                                                            <input type="email" value="srishty0806@gmail.com">
+
+                                                                                                                                                <label>NM ID (username) *</label>
+                                                                                                                                                    <input type="text" value="F6C846D0D6E6239868345A661">
+
+                                                                                                                                                        <label>Graduation College Name *</label>
+                                                                                                                                                            <input type="text" value="St. Theresa's Arts and Science">
+
+                                                                                                                                                                <label>University *</label>
+                                                                                                                                                                    <input type="text" value="Annamalai University">
+
+                                                                                                                                                                        <label>Department</label>
+                                                                                                                                                                            <input type="text" placeholder="Department">
+
+                                                                                                                                                                                <button class="btn">Update Profile</button>
+                                                                                                                                                                                  </div>
+
+                                                                                                                                                                                  </body>
+                                                                                                                                                                                  </html>
+                                                                            }
+                                                                        }
+                                                                }
+                                                            }
+                                                    }
+                                                }
+                                        }
+                                }
+                            }
+                        }
+                    }
+            }
